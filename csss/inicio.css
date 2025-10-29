@@ -1,0 +1,66 @@
+<style>
+  .logo {
+    width: 60px;
+  }
+
+  .titulo {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #0077b6;
+    transition: color 0.3s ease;
+  }
+
+  .titulo:hover {
+    color: #023e8a;
+  }
+
+  .subtitulo {
+    font-size: 1.1rem;
+    color: #555;
+    transition: color 0.3s ease;
+  }
+
+  .subtitulo:hover {
+    color: #000;
+  }
+
+  .bienvenida {
+    font-size: 0.95rem;
+    color: #444;
+    transition: color 0.3s ease;
+  }
+
+  .bienvenida:hover {
+    color: #111;
+  }
+
+  .btn-menu {
+    min-width: 220px;
+    color: #fff;
+    transition: background-color 0.3s ease;
+  }
+
+  .btn-outline-primary:hover {
+    background-color: #007bff;
+    color: white;
+  }
+
+  .btn-outline-secondary:hover {
+    background-color: #6c757d;
+    color: white;
+  }
+
+  .btn-outline-success:hover {
+    background-color: #198754;
+    color: white;
+  }
+
+  .btn-outline-dark:hover {
+    background-color: #343a40;
+    color: white;
+  }
+
+  .busqueda input {
+    border-radius: 20px;
+  }
+</style>
